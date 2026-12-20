@@ -1,0 +1,559 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+@media screen and (min-width: 800px) and (max-width: 1920px) {
+    .PC {
+        display: block;
+        width: 100%;
+    }
+    
+    .mini {
+        display: none;
+    }
+
+    body {
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+
+    .text {
+        font-family: serif;
+        font-size: 10vw;
+        font-weight: 800;
+        opacity: 0.8;
+        filter: blur(1.8px);
+        position: relative;
+        top: 16vh;
+        left: 15vw;
+        transform: rotate(90deg) scaleX(0.8) scaleY(1.4);
+        transform-origin: top left;
+        letter-spacing: 40px;
+        display: flex;
+    }
+    
+    .pic {
+        font-family: serif;
+        font-size: 7vw;
+        font-weight: 600;
+        opacity: 0.6;
+        filter: blur(1px);
+        width: 9vw;
+        height: 15vh;
+        margin: 0px;
+        position: absolute;
+        bottom: 9vh;
+    }
+    
+    .shoes {
+        font-family: serif;
+        font-size: 5vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1.7px);
+        width: 9vw;
+        height: 5vh;
+        margin: 0px;
+        position: absolute;
+        bottom: 3vh;
+        left: 3vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transform: scaleY(0.8);
+    
+    }
+    
+    .wall {
+        background-color: rgba(102, 103, 110, 0.498);
+        opacity: 0.6;
+        filter: blur(2px);
+        width: 100vw;
+        height: 3vh;
+        margin: 0px;
+        position: absolute;
+        top: 8vh;
+    }
+    
+    .re {
+        font-family: serif;
+        font-size: 5vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1.7px);
+        width: 9vw;
+        height: 20vh;
+        margin: 0px;
+        position: absolute;
+        top: 22vh;
+        left: 15vw;
+        transform: scaleX(0.6) scaleY(1.8);
+    }
+    
+    .elc {
+        font-family: serif;
+        font-size: 3vw;
+        font-weight: 550;
+        opacity: 0.8;
+        filter: blur(1.4px);
+        width: 9vw;
+        height: 5vh;
+        margin: 0px;
+        position: absolute;
+        top: 35vh;
+        left: 15.5vw;
+        transform: scaleX(0.6) scaleY(1.2);
+    }
+    
+    .water {
+        font-family: serif;
+        font-size: 8vw;
+        font-weight: 570;
+        opacity: 0.8;
+        filter: blur(1.8px);
+        width: 10vw;
+        height: 55vh;
+        margin: 0px;
+        position: absolute;
+        top: 15vh;
+        left: 47vw;        
+        transform: rotate(90deg) scaleX(0.8) scaleY(1.4);
+        transform-origin: top left;
+        letter-spacing: 40px;
+        display: flex;
+    }
+    
+    .wall2 {
+        background-color: rgba(102, 103, 110, 0.498);
+        opacity: 0.6;
+        filter: blur(2px);
+        width: 1vw;
+        height: 60vh;
+        margin: 0px;
+        position: absolute;
+        top: 11vh;
+        left: 48vw;
+    }
+    
+    .desk {
+        font-family: serif;
+        font-size: 8vw;
+        font-weight: 650;
+        opacity: 0.8;
+        filter: blur(1.8px);
+        width: 10vw;
+        height: 40vh;
+        margin: 0px;
+        position: absolute;
+        top: 18vh;
+        left: 62vw;
+        transform: rotate(270deg) scaleX(1.2) scaleY(1.4);
+    }
+    
+    .book {
+        font-family: serif;
+        font-size: 6vw;
+        font-weight: 650;
+        opacity: 0.8;
+        filter: blur(1.8px); 
+        width: 8vw;
+        height: 10vh;
+        margin: 0px;
+        position: absolute;
+        top: 63vh;
+        left: 51vw;
+        transform: rotate(270deg) scaleX(1.1) scaleY(0.8);
+    
+    }
+    
+    .bed {
+        font-family: serif;
+        font-size: 12vw;
+        font-weight: 800;
+        opacity: 0.8;
+        filter: blur(2px); 
+        width: 13vw;
+        height: 45vh;
+        margin: 0px;
+        position: absolute;
+        top: 23vh;
+        left: 90vw; 
+        transform: rotate(270deg) scaleX(1.1) scaleY(0.8);
+    }
+    
+    .bed2 {
+        font-family: serif;
+        font-size: 8vw;
+        font-weight: 600;
+        opacity: 0.6;
+        filter: blur(2px); 
+        width: 13vw;
+        height: 8vh;
+        margin: 0px;
+        position: absolute;
+        top: 60vh;
+        left: 85vw;
+        transform: scaleX(0.8) scaleY(0.6);
+    }
+    
+    .clo {
+        font-family: serif;
+        font-size: 10vw;
+        font-weight: 800;
+        opacity: 0.8;
+        filter: blur(2px); 
+        width: 13vw;
+        height: 12vh;
+        margin: 0px;
+        position: absolute;
+        bottom: 3vh;
+        left: 81vw; 
+        transform: scaleX(0.8) scaleY(0.6);
+    }
+    
+    .mir {
+        font-family: serif;
+        font-size: 6vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(2px); 
+        width: 8vw;
+        height: 3vh;
+        margin: 0px;
+        position: absolute;
+        bottom: 5vh;
+        left: 71vw;
+        transform: scaleX(0.8) scaleY(0.4);
+    }
+    
+    .cart {
+        font-family: serif;
+        font-size: 5vw;
+        font-weight: 600;
+        opacity: 0.6;
+        filter: blur(2px); 
+        width: 6vw;
+        height: 4vh;
+        margin: 0px;
+        position: absolute;
+        bottom: 3vh;
+        right: 31vw; 
+        transform: scaleX(0.4) scaleY(0.4);
+    }
+    
+    .light {
+        font-family: serif;
+        font-size: 5vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(2px); 
+        width: 6vw;
+        height: 8vh;
+        margin: 0px;
+        position: absolute;
+        top: 13vh;
+        right: 15vw; 
+        transform: scaleX(0.4) scaleY(0.8);
+    }
+    
+    .warm {
+        font-family: serif;
+        font-size: 3vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(2px); 
+        width: 5vw;
+        height: 5vh;
+        position: absolute;
+        top: 2vh;
+        left: 1vh;
+    }
+    
+    .one {
+        font-family: serif;
+        font-size: 1.7vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1px); 
+        width: 3vw;
+        height: 5vh;
+        position: absolute;
+        top: 2vh;
+        left: 38vw;
+    }
+    
+    .two {
+        font-family: serif;
+        font-size: 1.7vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1px); 
+        width: 3vw;
+        height: 5vh;
+        position: absolute;
+        top: 2vh;
+        left: 33vw;
+    }
+    
+    .thr {
+        font-family: serif;
+        font-size: 1.7vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1px); 
+        width: 3vw;
+        height: 5vh;
+        position: absolute;
+        top: 2vh;
+        left: 43vw;
+    }
+    
+    .idk {
+        font-family: serif;
+        font-size: 1.7vw;
+        font-weight: 600;
+        opacity: 0.8;
+        filter: blur(1px); 
+        width: 4vw;
+        height: 3vh;
+        position: absolute;
+        top: 4vh;
+        left: 50vw;
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width: 800px) {
+    .PC {
+        display: none;
+        width: 100%;
+    }
+
+    .mini {
+        display: block;
+    }
+
+
+.text {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 15vw;
+    height: 55vh;
+    padding: 20px;
+    position: absolute;
+    top: 13vh;
+}
+
+.pic {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 9vw;
+    height: 15vh;
+    margin: 0px;
+    position: absolute;
+    bottom: 13vh;
+}
+
+.shoes {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 9vw;
+    height: 5vh;
+    margin: 0px;
+    position: absolute;
+    bottom: 5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.wall {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 100vw;
+    height: 3vh;
+    margin: 0px;
+    position: absolute;
+    top: 8vh;
+}
+
+.re {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 9vw;
+    height: 20vh;
+    margin: 0px;
+    position: absolute;
+    top: 13vh;
+    left: 17vw;
+}
+
+.elc {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 9vw;
+    height: 5vh;
+    margin: 0px;
+    position: absolute;
+    top: 35vh;
+    left: 17vw;
+}
+
+.water {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 10vw;
+    height: 55vh;
+    margin: 0px;
+    position: absolute;
+    top: 13vh;
+    left: 38vw;
+}
+
+.wall2 {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 1vw;
+    height: 60vh;
+    margin: 0px;
+    position: absolute;
+    top: 11vh;
+    left: 50vw;
+}
+
+.desk {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 10vw;
+    height: 40vh;
+    margin: 0px;
+    position: absolute;
+    top: 13vh;
+    left: 53vw;
+}
+
+.book {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 8vw;
+    height: 10vh;
+    margin: 0px;
+    position: absolute;
+    top: 55vh;
+    left: 53vw;
+
+}
+
+.bed {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 13vw;
+    height: 45vh;
+    margin: 0px;
+    position: absolute;
+    top: 13vh;
+    right: 0vw; 
+}
+
+.bed2 {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 13vw;
+    height: 8vh;
+    margin: 0px;
+    position: absolute;
+    top: 60vh;
+    right: 0vw; 
+}
+
+.clo {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 13vw;
+    height: 12vh;
+    margin: 0px;
+    position: absolute;
+    bottom: 0vh;
+    right: 0vw; 
+}
+
+.mir {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 8vw;
+    height: 3vh;
+    margin: 0px;
+    position: absolute;
+    bottom: 2vh;
+    right: 15vw; 
+}
+
+.cart {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 6vw;
+    height: 4vh;
+    margin: 0px;
+    position: absolute;
+    bottom: 2vh;
+    right: 25vw; 
+}
+
+.light {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 6vw;
+    height: 8vh;
+    margin: 0px;
+    position: absolute;
+    top: 13vh;
+    right: 15vw; 
+}
+
+.warm {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 5vw;
+    height: 5vh;
+    position: absolute;
+    top: 2vh;
+    left: 1vh;
+}
+
+.trash {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 5vw;
+    height: 5vh;
+    position: absolute;
+    top: 2vh;
+    right: 1vw;
+}
+
+.one {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 3vw;
+    height: 5vh;
+    position: absolute;
+    top: 2vh;
+    left: 38vw;
+}
+
+.two {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 3vw;
+    height: 5vh;
+    position: absolute;
+    top: 2vh;
+    left: 33vw;
+}
+
+.thr {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 3vw;
+    height: 5vh;
+    position: absolute;
+    top: 2vh;
+    left: 43vw;
+}
+
+.idk {
+    background-color: rgba(177, 178, 197, 0.498);
+    width: 4vw;
+    height: 3vh;
+    position: absolute;
+    top: 4vh;
+    left: 50vw;
+}
+
+}
